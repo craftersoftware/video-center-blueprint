@@ -13,10 +13,10 @@ class Footer extends Component {
   }
 
   renderFooterNav(nav) {
-    if (Object.keys(nav).length === 0 && nav.constructor === Object) {
+    if (nav.length === 0) {
       return null;
     }
-    return nav.item.map((entry, i) => {
+    return nav.map((entry, i) => {
       return (
         <a
           key={i}
