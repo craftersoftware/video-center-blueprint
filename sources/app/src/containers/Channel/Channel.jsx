@@ -53,7 +53,7 @@ class Channel extends Component {
         fieldId: 'heroImage_s'
       },
       title: {
-        value: channelContent['internal-name'],
+        value: channelContent.craftercms.label,
         fieldId: 'internal-name'
       },
       subtitle: {
