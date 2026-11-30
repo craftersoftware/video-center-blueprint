@@ -29,7 +29,10 @@ class Home extends Component {
   }
 
   renderSlider(item) {
-    if (item.slider_o) {
+    const slider = item.slider_o;
+    // An empty array is truthy, so check for at least one entry
+    const hasSlider = Array.isArray(slider) ? slider.length > 0 : Boolean(slider);
+    if (hasSlider) {
       return (
         <Slider
           data={item.slider_o}

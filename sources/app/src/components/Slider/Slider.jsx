@@ -44,8 +44,11 @@ class Slider extends Component {
   }
 
   renderSlider() {
-    const model = this.state.data[0]
-    var slides = this.state.data[0].slides_o;
+    const model = this.state.data[0];
+    if (!model) {
+      return null;
+    }
+    var slides = model.slides_o ?? [];
 
     return (
       <SliderHolder className="hero-container hero-container__ghost">
